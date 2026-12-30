@@ -29,8 +29,7 @@ Thursday
 
 ## NO Heli Days 
 
-Friday 
-Saturday
+Friday 5am restart through to the Sunday 5am restart
 
 ## 📦 Crate Zone
 
